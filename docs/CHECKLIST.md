@@ -230,4 +230,12 @@ python check_consistency.py --ref reference/full-list.html --dart skin_tokens.da
 - [ ] 「实体字段抽取」为 0 时，连续多轮不触发该模型调用。
 - [ ] 用文件管理器「用其他应用打开」一个 .txt，Keepsake 出现在列表，打开后剪贴板有内容。
 
+---
 
+## 34. 对话页「+」里的叙事态开关（v3.14）
+
+- [ ] 设置里「文游模式」关闭时，「+」菜单第三行**整行禁用**（图标/文字 40%、Switch 灰），副标题提示去设置打开。
+- [ ] 打开文游后，同一行可点：切到叙事态 → 收起弹层 + 顶部 toast「已切到叙事态（文游）」；再打开变回可切回的文案。
+- [ ] 叙事态只影响当前会话：切到别的会话仍是普通聊天；切回普通后注入的【文游·口吻】消失。
+- [ ] 叙事态一轮对话**不写 brain**（不建默认角色卡、不写事实/情绪），关闭文游后所有会话恢复原样。
+- [ ] 工程侧：`chat_screen.dart` 的 `_showAttachMenu` / `_setNarrative`；`test/story_narrative_toggle_test.dart`。

@@ -7,8 +7,8 @@
 </head>
 <body>
 <div class="head">
-  <h1>聊天页 · 11 个状态</h1>
-  <p>空会话 / 正常 / 思考展开 / 流式（无正文）/ 流式（有正文）/ 失败 / 超长正文 / 搜索结果面板 / 长按菜单 / 附件草稿 / 语音模式。411dp × 892dp。</p>
+  <h1>聊天页 · 12 个状态</h1>
+  <p>空会话 / 正常 / 思考展开 / 流式（无正文）/ 流式（有正文）/ 失败 / 超长正文 / 搜索结果面板 / 长按菜单 / 附件草稿 / 语音模式 / 「+」菜单。411dp × 892dp。</p>
 </div>
 <div id="root"></div>
 
@@ -274,6 +274,23 @@ S['聊天 · 语音模式'] = chatBar('批量重命名脚本') + usage() +
   I.mic(18) + '松开发送，上划取消</span>' +
   '<span class="mic" style="color:var(--sel-bar)">' + I.down(20) + '</span>' +
   '<span class="send stop">' + I.stop(18) + '</span></div></div>';
+
+/* ── 补充：「+」菜单（图片 / 文件 / 叙事态） ── */
+S['聊天 · 「+」菜单'] = chatBar('批量重命名脚本') + usage() +
+  '<div class="thread" style="flex:0 0 auto">' +
+  '<div class="user">帮我写一个 Python 脚本，批量重命名文件</div>' +
+  '</div>' +
+  '<div class="scrim"></div><div class="sheet">' +
+  '<div class="handle"></div>' +
+  '<div class="sheetacts">' +
+  '<div class="row2"><span style="color:var(--sel-bar)">' + I.plus(20) + '</span>' +
+  '<div class="t">图片<span class="d">拍照，或从相册选择</span></div></div>' +
+  '<div class="row2"><span style="color:var(--sel-bar)">' + I.open(20) + '</span>' +
+  '<div class="t">文件<span class="d">从常用文件目录里选文档、压缩包、音频等</span></div></div>' +
+  '<div class="row2"><span style="color:var(--sel-bar)">' + I.star(20) + '</span>' +
+  '<div class="t">叙事态（文游）<span class="d">当前：普通聊天 · 打开后本会话按剧情回复</span></div>' +
+  '<span class="sw"><i></i></span></div>' +
+  '</div></div>';
 
 const ORDER = only ? [only] : ['a', 'e', 'h'];
 const root = document.getElementById('root');

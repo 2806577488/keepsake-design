@@ -7,10 +7,10 @@
 
 - **SPEC §4.6.1**：新增「+」菜单规格（图片 / 文件 / 叙事态三行、`Switch`、三态文案、插件关闭时的禁用态、
   顶部 toast 文案、叙事态只影响本会话且不写 brain 的边界）。
-- **CHECKLIST §34**：4 条验收。
+- **新增 `docs/interactions-v314.md`**：三态文案、切换行为、toast、边界与工程映射；**CHECKLIST §34**：4 条验收。
+- **`reference/full-chat.html` 已加「聊天 · 「+」菜单」场景**（三行 + 叙事态 Switch），顶部状态清单同步到 12 个。
 - 工程侧（keepsake 0.4.57）：`chat_screen.dart` 的 `_showAttachMenu` 增加叙事态行 + `_setNarrative`；
   `test/story_narrative_toggle_test.dart` 覆盖开关往返与「插件关闭零副作用」。
-- `reference/full-chat.html` 暂未加这一屏，等下一轮出 v3.14 参考稿时补。
 
 ### Token 变化
 

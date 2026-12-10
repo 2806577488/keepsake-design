@@ -1,5 +1,22 @@
 # 版本历史
 
+## v3.16 — 大脑分层：角色选择改搜索弹层（3000+ 卡不卡）
+
+起因：导入 3000+ 会话后，大脑分层把所有角色卡渲染成 `Wrap<ChoiceChip>`，
+打开页面卡死、也没法找。
+
+- **`docs/brain-layers.md` §2.1**：新增「角色选择弹层」规格——当前角色一行、
+  85% 底部弹层、按名搜索、「显示 N」、`ListView.builder` 虚拟化、选中 `check`、
+  空结果文案；明确禁止一次性渲染全部 chips。
+- **CHECKLIST §32**：新增两条验收。
+- 工程侧（keepsake 0.4.64）：新增 `features/settings/character_picker_sheet.dart`；
+  `brain_layers_screen.dart` 用一行选择器替换 chips；`character_picker_test.dart`
+  用 3000 张卡验证只构建可见行、搜索与选择。
+
+### Token 变化
+
+无。复用 `rCard` / `high` / `check` 主色。
+
 ## v3.15 — 弹层多行输入：固定高度 + 内部滚动
 
 起因：设置 →「专业规范」的弹层里，输入框用 `minLines: 6 / maxLines: 10` 直接塞在

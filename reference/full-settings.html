@@ -188,6 +188,15 @@ S['弹层 · 模型选择'] = setBar('批量重命名脚本') +
   '<div style="padding:6px 20px 0;font-size:12px;color:var(--on-v);line-height:1.5">只影响当前会话，不改全局设置。</div>' +
   '</div>';
 
+S['弹层 · 专业规范'] = setBar('设置') +
+  '<div class="scrim"></div><div class="dialog">' +
+  '<h4>专业规范</h4>' +
+  '<p>这个领域的规矩：该做什么、不该做什么、什么时候让人去线下确认。会追加在系统提示词之后，每条一行。</p>' +
+  '<textarea>先问清症状与病程，再谈辨证\n不给具体剂量，只讲配伍思路</textarea>' +
+  '<p class="hint">示例：\n- 先问清症状与病程，再谈辨证\n- 不给具体剂量，只讲配伍思路</p>' +
+  '<div class="acts"><span class="btn" style="color:var(--on-v)">取消</span>' +
+  '<span class="btn" style="background:var(--sel-bar);color:#FFFFFF">保存</span></div></div>';
+
 const ORDER = only ? [only] : ['a', 'e', 'h'];
 const root = document.getElementById('root');
 ORDER.forEach(function (key) {

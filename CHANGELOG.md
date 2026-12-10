@@ -1,5 +1,22 @@
 # 版本历史
 
+## v3.15 — 弹层多行输入：固定高度 + 内部滚动
+
+起因：设置 →「专业规范」的弹层里，输入框用 `minLines: 6 / maxLines: 10` 直接塞在
+`AlertDialog` 的 Column 里。键盘弹起后弹层可用高度变小，输入框仍按 6~10 行长高，
+文字/说明被挤出弹层，看起来像「文字超出输入框」。
+
+- **SPEC §4.6.2**：新增「弹层内多行输入」规则（固定 120–200dp、内部滚动、`rCard` 圆角、
+  弹层 `scrollable`，禁止 minLines/maxLines 撑高）。
+- **CHECKLIST G**：新增一条验收。
+- **`reference/full-settings.html`**：新增「弹层 · 专业规范」场景（textarea 固定高度）。
+- 工程侧（keepsake 0.4.62）：新增 `core/ui/dialog_multiline_field.dart`，
+  「系统提示词 / 专业规范」共用；`test/dialog_multiline_field_test.dart` 覆盖长文本与矮屏。
+
+### Token 变化
+
+无。多行字段沿用 `rCard` / `ov` / `selBar` / `highest`，没有新增色值。
+
 ## v3.14 — 对话页「+」新增「叙事态（文游）」开关
 
 起因：文游（角色扮演）此前只有设置页的全局开关和底层 `StorySessionMeta.setNarrative`，对话里没有入口，

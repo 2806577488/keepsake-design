@@ -247,6 +247,13 @@ body {
 .dialog .btn { height: 38px; padding: 0 16px; border-radius: var(--r-card); font-size: 14px;
                font-weight: var(--title-w); color: var(--sel-bar); display: inline-flex; align-items: center; }
 .dialog .btn.red { background: var(--err-c); color: var(--on-err-c); }
+/* v3.15：弹层内多行输入固定高度、内部滚动，圆角 rCard。 */
+.dialog textarea { width: 100%; box-sizing: border-box; height: 150px; margin: 8px 0 10px;
+                   padding: 12px; border-radius: var(--r-card); border: 1px solid var(--ov);
+                   background: var(--field-bg); color: var(--on-s); font: inherit;
+                   font-size: 14px; line-height: 1.5; resize: none; outline: none; }
+.dialog .hint { margin: 0 0 14px; font-size: 12px; line-height: 1.5;
+                color: var(--on-v); white-space: pre-line; }
 .sheetacts { display: flex; flex-direction: column; }
 .sheetacts .row2 { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 8px 20px; font-size: var(--fs-body); }
 .sheetacts .row2 .t { flex: 1; }
